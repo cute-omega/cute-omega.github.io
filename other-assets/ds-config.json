@@ -3389,7 +3389,7 @@
     },
     metaInfo: {
       updateLog: "周期性自动更新",
-      version: 202611300041,
+      version: 202611301356,
       id: "io.github.cute-omega",
     },
   },
