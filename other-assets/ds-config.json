@@ -1544,7 +1544,6 @@
           sni: "baidu.com",
         },
         ".*": {
-          verifyHost: "steamcommunity.com",
           sni: "none",
         },
       },
@@ -2154,6 +2153,7 @@
       },
       "*gelbooru.com": {
         ".*": {
+          verifyHost: "gelbooru.com",
           sni: "none",
         },
       },
@@ -3389,7 +3389,7 @@
     },
     metaInfo: {
       updateLog: "周期性自动更新",
-      version: 202612061337,
+      version: 202612070046,
       id: "io.github.cute-omega",
     },
   },
