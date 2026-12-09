@@ -441,16 +441,15 @@
         "52.6.22.65": true,
       },
       "jsdelivr.pai233.top": {
+        "66.33.60.129": true,
         "66.33.60.130": true,
         "66.33.60.193": true,
         "76.76.21.123": true,
         "76.76.21.142": true,
-        "66.33.60.34": true,
-        "66.33.60.66": true,
-        "76.76.21.61": true,
-      },
-      "packages.elastic.co": {
-        "34.120.127.130": true,
+        "76.76.21.241": true,
+        "66.33.60.35": true,
+        "66.33.60.67": true,
+        "76.76.21.22": true,
       },
       "public.api.bsky.app": {
         "185.111.111.157": true,
@@ -1124,8 +1123,8 @@
         "51.137.3.17": true,
       },
       "s.yimg.com": {
-        "69.147.80.12": true,
-        "69.147.80.15": true,
+        "69.147.65.251": true,
+        "69.147.65.252": true,
       },
       "telegra.ph": {
         "149.154.161.145": true,
@@ -1530,7 +1529,8 @@
       },
       "downloads.openwrt.org": {
         ".*": {
-          proxy: "openwrt.proxy.ustclug.org",
+          proxy: "mirrors.ustc.edu.cn/openwrt",
+          desc: "USTC 的 openwrt.proxy.ustclug.org 反代已下线，改用 USTC 镜像的 /openwrt 路径（与原站目录结构一致）",
         },
       },
       "fra-storage.proton.me": {
@@ -1612,13 +1612,14 @@
           sni: "baidu.com",
         },
         ".*": {
+          verifyHost: "steamcommunity.com",
           sni: "none",
         },
       },
       "ajax.googleapis.com": {
         ".*": {
-          proxy: "ajax.proxy.ustclug.org",
-          desc: "根据2026年4月24日时访问https://mirrors.ustc.edu.cn 的说明，修正internal v202604122348中指向ajax.lug.ustc.edu.cn的配置",
+          proxy: "ajax.loli.net",
+          desc: "USTC 的 ajax.proxy.ustclug.org 反代已下线（无解析），改用 ajax.loli.net；路径结构一致",
         },
       },
       "codeload.github.com": {
@@ -1649,11 +1650,6 @@
           requestReplace: {
             doDownload: true,
           },
-        },
-      },
-      "packages.elastic.co": {
-        ".*": {
-          proxy: "elastic.proxy.ustclug.org",
         },
       },
       "public.api.bsky.app": {
@@ -1774,7 +1770,8 @@
       },
       "ppa.launchpad.net": {
         ".*": {
-          proxy: "launchpad.proxy.ustclug.org",
+          proxy: "ppa.launchpadcontent.net",
+          desc: "USTC 的 launchpad.proxy.ustclug.org 反代已下线；Launchpad 官方已把 PPA 迁到 ppa.launchpadcontent.net，路径一致",
         },
       },
       "upld.e-hentai.org": {
@@ -1999,8 +1996,10 @@
         },
       },
       "repo1.maven.org": {
-        ".*": {
-          proxy: "maven.proxy.ustclug.org",
+        "^/maven2/(.*)$": {
+          replace: "^/maven2/(.*)$",
+          proxy: "https://maven.aliyun.com/repository/central/$1",
+          desc: "USTC 的 maven.proxy.ustclug.org 反代已下线，改用阿里云 Maven 中央仓库镜像（去掉原站 /maven2 前缀）",
         },
       },
       "status.bsky.app": {
@@ -3457,7 +3456,7 @@
     },
     metaInfo: {
       updateLog: "周期性自动更新",
-      version: 202612090937,
+      version: 202612100701,
       id: "io.github.cute-omega.dns",
     },
   },

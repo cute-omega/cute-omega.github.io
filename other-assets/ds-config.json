@@ -1462,7 +1462,8 @@
       },
       "downloads.openwrt.org": {
         ".*": {
-          proxy: "openwrt.proxy.ustclug.org",
+          proxy: "mirrors.ustc.edu.cn/openwrt",
+          desc: "USTC 的 openwrt.proxy.ustclug.org 反代已下线，改用 USTC 镜像的 /openwrt 路径（与原站目录结构一致）",
         },
       },
       "fra-storage.proton.me": {
@@ -1544,13 +1545,14 @@
           sni: "baidu.com",
         },
         ".*": {
+          verifyHost: "steamcommunity.com",
           sni: "none",
         },
       },
       "ajax.googleapis.com": {
         ".*": {
-          proxy: "ajax.proxy.ustclug.org",
-          desc: "根据2026年4月24日时访问https://mirrors.ustc.edu.cn 的说明，修正internal v202604122348中指向ajax.lug.ustc.edu.cn的配置",
+          proxy: "ajax.loli.net",
+          desc: "USTC 的 ajax.proxy.ustclug.org 反代已下线（无解析），改用 ajax.loli.net；路径结构一致",
         },
       },
       "codeload.github.com": {
@@ -1581,11 +1583,6 @@
           requestReplace: {
             doDownload: true,
           },
-        },
-      },
-      "packages.elastic.co": {
-        ".*": {
-          proxy: "elastic.proxy.ustclug.org",
         },
       },
       "public.api.bsky.app": {
@@ -1706,7 +1703,8 @@
       },
       "ppa.launchpad.net": {
         ".*": {
-          proxy: "launchpad.proxy.ustclug.org",
+          proxy: "ppa.launchpadcontent.net",
+          desc: "USTC 的 launchpad.proxy.ustclug.org 反代已下线；Launchpad 官方已把 PPA 迁到 ppa.launchpadcontent.net，路径一致",
         },
       },
       "upld.e-hentai.org": {
@@ -1931,8 +1929,10 @@
         },
       },
       "repo1.maven.org": {
-        ".*": {
-          proxy: "maven.proxy.ustclug.org",
+        "^/maven2/(.*)$": {
+          replace: "^/maven2/(.*)$",
+          proxy: "https://maven.aliyun.com/repository/central/$1",
+          desc: "USTC 的 maven.proxy.ustclug.org 反代已下线，改用阿里云 Maven 中央仓库镜像（去掉原站 /maven2 前缀）",
         },
       },
       "status.bsky.app": {
@@ -3389,7 +3389,7 @@
     },
     metaInfo: {
       updateLog: "周期性自动更新",
-      version: 202612090937,
+      version: 202612100701,
       id: "io.github.cute-omega",
     },
   },
