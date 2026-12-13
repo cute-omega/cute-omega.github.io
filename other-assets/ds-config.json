@@ -2323,6 +2323,11 @@
           sni: "none",
         },
       },
+      "*twitter.com": {
+        ".*": {
+          sni: "none",
+        },
+      },
       "*xvideos.com": {
         ".*": {
           sni: "none",
@@ -2544,6 +2549,11 @@
         },
       },
       "*rutube.ru": {
+        ".*": {
+          sni: "none",
+        },
+      },
+      "*twimg.com": {
         ".*": {
           sni: "none",
         },
@@ -3360,7 +3370,7 @@
     },
     metaInfo: {
       updateLog: "周期性自动更新",
-      version: 202612130738,
+      version: 202612131248,
       id: "io.github.cute-omega",
     },
   },
