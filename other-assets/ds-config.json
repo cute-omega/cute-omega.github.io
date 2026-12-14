@@ -1166,7 +1166,6 @@
     intercepts: {
       "^.*(youtube.com|gstatic.com|youtube.nocookie.com|youtu.be|ggpht.com|i.ytimg.com|blogger.com|doodles.google|about.google|android.com|antigravity.google)$": {
         ".*": {
-          unVerifySsl: true,
           sni: "www.google.cn",
         },
       },
@@ -1182,7 +1181,6 @@
       },
       "^(?!.*(translate-pa).google(?:apis|usercontent)?.com).*google(?:apis|usercontent)?.com$": {
         ".*": {
-          unVerifySsl: true,
           desc: "部分需要走其它代理的服务",
           sni: "www.google.cn",
         },
@@ -1228,7 +1226,6 @@
       },
       "^(registry-1|index)\\.docker\\.io$": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -1244,7 +1241,6 @@
       },
       "external-content.duckduckgo.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "none",
         },
       },
@@ -1289,7 +1285,6 @@
       },
       "^.*\\.google\\.com(\\.\\w+)?$": {
         ".*": {
-          unVerifySsl: true,
           sni: "www.google.cn",
         },
       },
@@ -1338,7 +1333,6 @@
       },
       "*.youtube-nocookie.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -1475,7 +1469,6 @@
       },
       "update.greasyfork.org": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -1501,7 +1494,6 @@
           desc: "采集数据，快速成功",
         },
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -1532,11 +1524,12 @@
       },
       "*steamcommunity.com": {
         "^(?!/discussions|/Profile|/app.*/discussions).*$": {
-          unVerifySsl: true,
+          verifyHost: "steamcommunity.com",
           desc: "讨论区锁区,考虑不拦截丢给彩蛋",
           sni: "baidu.com",
         },
         ".*": {
+          verifyHost: "steamcommunity.com",
           sni: "none",
         },
       },
@@ -1588,7 +1581,6 @@
       },
       "*.cdninstagram.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "g.cn",
         },
       },
@@ -1606,7 +1598,6 @@
       },
       "*onedrive.live.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "none",
         },
       },
@@ -1705,7 +1696,7 @@
       },
       "*.googleapis.com": {
         ".*": {
-          unVerifySsl: true,
+          verifyHost: "google.cn",
           sni: "www.google.cn",
         },
       },
@@ -1820,7 +1811,6 @@
       },
       "*.instagram.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "g.cn",
         },
       },
@@ -1847,7 +1837,6 @@
       },
       "*duckduckgo.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "none",
         },
       },
@@ -1943,13 +1932,11 @@
       },
       "*.gravatar.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
       "*apkmirror.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "none",
         },
       },
@@ -1976,7 +1963,6 @@
       },
       "*startpage.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "none",
         },
       },
@@ -2088,12 +2074,6 @@
           desc: "reCAPTCHA 静态资源走国内镜像，与下方 www.gstatic.com 的同源规则配套",
         },
       },
-      "*.intercom.io": {
-        ".*": {
-          unVerifySsl: true,
-          sni: "g.cn",
-        },
-      },
       "*.windows.net": {
         ".*": {
           unVerifySsl: true,
@@ -2102,7 +2082,6 @@
       },
       "*.youtube.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -2236,7 +2215,6 @@
       },
       "*archive.org": {
         ".*": {
-          unVerifySsl: true,
           sni: "none",
         },
       },
@@ -2267,13 +2245,12 @@
       },
       "*dropbox.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "none",
         },
       },
       "*f-droid.org": {
         ".*": {
-          unVerifySsl: true,
+          verifyHost: "f-droid.org",
           sni: "baidu.com",
         },
       },
@@ -2365,7 +2342,6 @@
       },
       "*.ggpht.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "g.cn",
         },
       },
@@ -2382,7 +2358,6 @@
       },
       "*.pximg.net": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -2488,13 +2463,11 @@
       },
       "i.ytimg.com": {
         ".*": {
-          unVerifySsl: true,
           sni: "g.cn",
         },
       },
       "*.youtu.be": {
         ".*": {
-          unVerifySsl: true,
           sni: "baidu.com",
         },
       },
@@ -2916,7 +2889,7 @@
         ],
         tryAllProviders: true,
         parallelDelay: 200,
-        sharedConfig: "AEX+DQBBqgAgACC8FOZ+JmxbYV9B4acVyK8V+cnbzH4VNFVvMSDOD+kZOQAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
+        sharedConfig: "AEX+DQBBSQAgACA/vqnXmaMd9P6EUgzUHkO5IJM4A1mZw1XE2zko2MfrKQAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
         publicName: "cloudflare-ech.com",
         cacheSize: 512,
         emptyTtl: 600000,
@@ -3370,7 +3343,7 @@
     },
     metaInfo: {
       updateLog: "周期性自动更新",
-      version: 202612131928,
+      version: 202612141401,
       id: "io.github.cute-omega",
     },
   },
