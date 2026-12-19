@@ -450,13 +450,12 @@
       },
       "jsdelivr.pai233.top": {
         "66.33.60.130": true,
-        "66.33.60.193": true,
         "66.33.60.194": true,
         "76.76.21.123": true,
-        "76.76.21.142": true,
+        "76.76.21.164": true,
         "76.76.21.241": true,
-        "66.33.60.35": true,
         "66.33.60.67": true,
+        "76.76.21.93": true,
       },
       "public.api.bsky.app": {
         "185.111.111.157": true,
@@ -3001,7 +3000,7 @@
         ],
         tryAllProviders: true,
         parallelDelay: 200,
-        sharedConfig: "AEX+DQBBTQAgACBy3p68FeLD1GrOcJPKO89k06ymsDxb7dw/AJDA1l+9UgAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
+        sharedConfig: "AEX+DQBBmwAgACCWOgPG6rXDjuHRmPbmMBrJ9VIjS++0wuBmFvQmNxxDYwAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
         publicName: "cloudflare-ech.com",
         cacheSize: 512,
         emptyTtl: 600000,
@@ -3455,7 +3454,7 @@
     },
     metaInfo: {
       updateLog: "周期性自动更新",
-      version: 202612190416,
+      version: 202612191143,
       id: "io.github.cute-omega.dns",
     },
   },
