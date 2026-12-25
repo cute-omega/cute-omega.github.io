@@ -450,11 +450,10 @@
       },
       "jsdelivr.pai233.top": {
         "66.33.60.129": true,
-        "66.33.60.130": true,
-        "66.33.60.194": true,
-        "76.76.21.123": true,
-        "76.76.21.142": true,
-        "66.33.60.35": true,
+        "76.76.21.241": true,
+        "66.33.60.34": true,
+        "66.33.60.66": true,
+        "66.33.60.67": true,
         "76.76.21.98": true,
       },
       "public.api.bsky.app": {
@@ -1127,8 +1126,10 @@
         "51.137.3.17": true,
       },
       "s.yimg.com": {
-        "69.147.92.11": true,
-        "69.147.92.12": true,
+        "69.147.80.12": true,
+        "69.147.80.15": true,
+        "74.6.160.106": true,
+        "74.6.160.107": true,
       },
       "telegra.ph": {
         "149.154.161.145": true,
@@ -3000,7 +3001,7 @@
         ],
         tryAllProviders: true,
         parallelDelay: 200,
-        sharedConfig: "AEX+DQBB1QAgACBH2M7Soi0oiD63N/aAC0koLqkIfHQN6t3UQTRYcsuiaQAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
+        sharedConfig: "AEX+DQBBNQAgACBu5qWpQvezpvBUHxdC1M2ay53j/rkUxEP8uM2ieDqAbgAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
         publicName: "cloudflare-ech.com",
         cacheSize: 512,
         emptyTtl: 600000,
@@ -3454,7 +3455,7 @@
     },
     metaInfo: {
       updateLog: "周期性自动更新",
-      version: 202612250459,
+      version: 202612251228,
       id: "io.github.cute-omega.dns",
     },
   },
