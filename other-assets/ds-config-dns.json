@@ -449,14 +449,12 @@
         "52.6.22.65": true,
       },
       "jsdelivr.pai233.top": {
+        "66.33.60.130": true,
         "66.33.60.193": true,
-        "76.76.21.142": true,
-        "76.76.21.164": true,
+        "66.33.60.194": true,
         "76.76.21.241": true,
-        "66.33.60.35": true,
         "66.33.60.66": true,
-        "66.33.60.67": true,
-        "76.76.21.93": true,
+        "76.76.21.22": true,
         "76.76.21.98": true,
       },
       "public.api.bsky.app": {
@@ -1129,10 +1127,10 @@
         "51.137.3.17": true,
       },
       "s.yimg.com": {
-        "69.147.65.251": true,
-        "69.147.65.252": true,
-        "69.147.87.251": true,
-        "69.147.87.252": true,
+        "69.147.80.12": true,
+        "69.147.80.15": true,
+        "74.6.160.106": true,
+        "74.6.160.107": true,
       },
       "telegra.ph": {
         "149.154.161.145": true,
@@ -2702,7 +2700,7 @@
       },
       "*arena.ai": {
         ".*": {
-          verifyHost: "openpgpkey.arena.ai",
+          verifyHost: "mta-sts.everify.arena.ai",
           sni: "arena.ai",
         },
       },
@@ -3004,7 +3002,7 @@
         ],
         tryAllProviders: true,
         parallelDelay: 200,
-        sharedConfig: "AEX+DQBByQAgACBbeEGsZCcncJkuBr/5ueKUcb66qDo3/cNmPs3bxFsbCwAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
+        sharedConfig: "AEX+DQBB7QAgACA8WehxSbEWVt4YDlRl0KKKFGMdGTkfaZ6ZH1qNfoS+LAAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
         publicName: "cloudflare-ech.com",
         cacheSize: 512,
         emptyTtl: 600000,
@@ -3458,7 +3456,7 @@
     },
     metaInfo: {
       updateLog: "周期性自动更新",
-      version: 202612260504,
+      version: 202612261226,
       id: "io.github.cute-omega.dns",
     },
   },

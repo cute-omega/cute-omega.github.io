@@ -2633,7 +2633,7 @@
       },
       "*arena.ai": {
         ".*": {
-          verifyHost: "openpgpkey.arena.ai",
+          verifyHost: "mta-sts.everify.arena.ai",
           sni: "arena.ai",
         },
       },
@@ -2935,7 +2935,7 @@
         ],
         tryAllProviders: true,
         parallelDelay: 200,
-        sharedConfig: "AEX+DQBByQAgACBbeEGsZCcncJkuBr/5ueKUcb66qDo3/cNmPs3bxFsbCwAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
+        sharedConfig: "AEX+DQBB7QAgACA8WehxSbEWVt4YDlRl0KKKFGMdGTkfaZ6ZH1qNfoS+LAAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
         publicName: "cloudflare-ech.com",
         cacheSize: 512,
         emptyTtl: 600000,
@@ -3389,7 +3389,7 @@
     },
     metaInfo: {
       updateLog: "周期性自动更新",
-      version: 202612260504,
+      version: 202612261226,
       id: "io.github.cute-omega",
     },
   },
