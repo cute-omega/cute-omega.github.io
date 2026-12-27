@@ -449,12 +449,11 @@
         "52.6.22.65": true,
       },
       "jsdelivr.pai233.top": {
-        "66.33.60.130": true,
-        "66.33.60.194": true,
         "76.76.21.142": true,
         "76.76.21.164": true,
         "66.33.60.66": true,
-        "76.76.21.22": true,
+        "66.33.60.67": true,
+        "76.76.21.61": true,
         "76.76.21.93": true,
       },
       "public.api.bsky.app": {
@@ -973,6 +972,7 @@
       "cn.vuejs.org": {
         "104.21.55.229": true,
         "172.67.174.37": true,
+        "172.64.80.1": true,
       },
       "*.claude.ai": {
         "2a01:4f8:c2c:123f:64:5:a04f:680a": true,
@@ -1127,10 +1127,8 @@
         "51.137.3.17": true,
       },
       "s.yimg.com": {
-        "69.147.80.12": true,
-        "69.147.80.15": true,
-        "74.6.160.106": true,
-        "74.6.160.107": true,
+        "69.147.92.11": true,
+        "69.147.92.12": true,
       },
       "telegra.ph": {
         "149.154.161.145": true,
@@ -3002,7 +3000,7 @@
         ],
         tryAllProviders: true,
         parallelDelay: 200,
-        sharedConfig: "AEX+DQBBEwAgACACuLSr7NAk+b4UvGIPoDRjY+SxXT18fuFMOzHjqPN4fwAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
+        sharedConfig: "AEX+DQBBMwAgACCY2eI4Ea8kBYNKWQN44I+6qxkzClIwjHvRRkfqPwc5SwAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
         publicName: "cloudflare-ech.com",
         cacheSize: 512,
         emptyTtl: 600000,
@@ -3456,7 +3454,7 @@
     },
     metaInfo: {
       updateLog: "周期性自动更新",
-      version: 202612271204,
+      version: 202612272300,
       id: "io.github.cute-omega.dns",
     },
   },
