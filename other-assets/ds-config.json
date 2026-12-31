@@ -2935,7 +2935,7 @@
         ],
         tryAllProviders: true,
         parallelDelay: 200,
-        sharedConfig: "AEX+DQBB0wAgACD6+Ko1P1SK69GJB61vqL2Nqdnn7hjspLCsXTRMbIcrGAAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
+        sharedConfig: "AEX+DQBBVAAgACAwyHmhi7eVPmcW31VJazMdhf0tZCsHpxVRIE6CuO+sPgAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA=",
         publicName: "cloudflare-ech.com",
         cacheSize: 512,
         emptyTtl: 600000,
@@ -3389,7 +3389,7 @@
     },
     metaInfo: {
       updateLog: "周期性自动更新",
-      version: 202612310546,
+      version: 202612311252,
       id: "io.github.cute-omega",
     },
   },
